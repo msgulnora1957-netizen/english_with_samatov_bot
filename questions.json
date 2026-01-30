@@ -1,0 +1,4 @@
+[
+  {"q": "I ___ a student.", "o": ["am", "is", "are"], "c": "am"},
+  {"q": "She ___ English well.", "o": ["speak", "speaks", "speaking"], "c": "speaks"}
+]
